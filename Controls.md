@@ -56,7 +56,26 @@ These keybinds open their respective menus. The pause menu where settings can be
 - I -> Inventory Menu
 
 ## Inventory / Menu Controls
-inventory controls (select item, move item around)
+These controls handle navigation through menus in the game. These menus can be entirely navigated and used with only a mouse, but keyboard options are available for those who prefer to navigate with a keyboard. Unlike the other control schemes in the game this one cannot be changed by the player. The picture below shows the control scheme.
+
+![Menu Controls](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/eb85320e-b015-42fb-abab-e4e9cf7afc6e)
+
+The controls have been color coded like in the previous section, however they are each individually labeled. These controls are split into general menu controls and Inventory controls (which are slightly different but still menu navigation).
+
+### Basic Menu
+The controls for the menus are designed to work primarily with the mouse. When an option is clicked it is selected and its value can be changed. Alternatively the keyboard can be used according to the controls below. The general layout of the menus will be a list of options / menus for the player to choose from.
+- Move Up -> W / Up arrow
+- Move Down -> S / Down arrow
+- Select Option / Menu -> E / Enter / Mouse Click
+- Back / Exit -> Esc
+- Increase Value -> D / Right arrow
+- Decrease Value -> A / Left arrow
+
+
+### Inventory Controls
+The inventory is like most other menus in the game, using WASD to move the selector around and be exited using the escape key. Unlike other menus, selecting items from the player's inventory opens a item sub menu that allows the player to equip the item (if it is equipment), inspect the item, or drop the item. Item inspection is a key part of the investigation gameplay, and later the player gain a blacklight which can be used to reveal invisible markings on item models. Extra keys are added to the basic menu to accommodate this part of gameplay (shown in pink on the controls diagram). A rough layout of the inventory menu is included below.
+
+![Iventory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/4f5bad46-67ff-49a0-9f1c-1867386f697b)
 
 ## Media Controls
 console terminal controls (enter commands, video controls)
