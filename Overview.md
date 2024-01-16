@@ -21,6 +21,9 @@ The non-linear story telling and file searching mechanics are a big inspiration 
 
 - ### House of Leaves
 The main inspiration from "House of Leaves" is having the world / levels distort and reality begin to break making the player feel lost and vulnerable.
+
+- ### P.T.
+This is a very similar idea to "House of Leaves", but done within a video game. Distorting space and making a home into a dangerous and terrifying place.
  
 - ### Eternal Darkness
 The feel of this game is very different from what the [game title] is supposed to be. The main inspiration from this is the sanity mechanics. These would affect game elements and potentially even the player's game data or perceived exterior to the game.
