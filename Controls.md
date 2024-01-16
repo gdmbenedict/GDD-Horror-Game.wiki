@@ -78,6 +78,7 @@ The inventory is like most other menus in the game, using WASD to move the selec
 ![Iventory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/4f5bad46-67ff-49a0-9f1c-1867386f697b)
 
 ## Media Controls
-console terminal controls (enter commands, video controls)
-video controls (fast forward, turn back, pause, "enhance", edit video) 
-"walkman" controls (fast foraward, turn back, pause)
+
+[Game Title] requires looking through media files to find clues. This is done through the terminal in the safe room, and has a set of controls to help edit media files to find the hidden messages and codes contained therein (often used as keys to continue progression).
+
+Media files are accessed using entering a keyword to access the file, and then choosing which program the player wishes to open that media file in. Once opened, editing options are shown in the program to the player. These options generally include using the left and right arrow keys (or A & D keys) to control the direction and speed of playback, and the up and down arrow keys (or W & S keys) to modify attributes of the media file in the program.
