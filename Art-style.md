@@ -2,22 +2,29 @@ The requirements for the art style for [Game Title] are that it is capable of gi
 
 There have been a couple other games that have a similar art style to this (even some relatively recent and popular ones like Buckshot Roulette). Some examples of the art style aimed for in this game are found below (with the game that they come from listed along side them). [This](https://www.youtube.com/watch?v=PIcmLnzyKMQ) video is a good breakdown on the appeal of a low poly horror game.
 
-Gloomwood
+## Gloomwood
 
-![GloomWood](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f1b56ef0-5edc-4c4f-aa06-308a8355a74e|width=100)
+![GloomWood](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/697a2769-99d0-4d2b-89a1-8ca606754448)
 
-Silent Hill
+Gloomwood, as a modern low poly game rides the line between old and new. It employs a low poly style that has a few more polygons than the PS1 era, but is still visibly low poly. It also takes advantage of the detail of modern textures to show more detail than was normal for the time.
 
-![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/b6713611-4355-4a09-8847-16dd4229d1b1|width=500)
+### pros:
 
-Lake Haven
+### cons:
 
-![Lake Haven](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/33e57e0e-94f9-4fd7-b489-dd512fcd3e61)
+## Silent Hill
 
-Iron Lung
+![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/181fae95-a933-4298-a56d-4ed488407ccf)
 
-![Screenshot_of_Ironlung_video_game](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/86020516-1645-4116-a817-2cfa81b811e5)
+## Lake Haven
 
-Buckshot Roulette
+![LakeHaven](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/0d0f9a19-40f5-4809-b5f5-ad523ce741be)
 
-![BuckshotRoulette](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ae9afedc-8758-4961-bcec-34dd0b793c1a)
+## Iron Lung
+
+![IronLung](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44c032f3-cbdc-4df6-80aa-16a6754a2433)
+
+## Buckshot Roulette
+
+![BuckshotRoulette](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e5fa3d87-791f-40f8-b6fa-e7ef75270a12)
+
