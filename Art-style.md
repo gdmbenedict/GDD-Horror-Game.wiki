@@ -4,7 +4,7 @@ There have been a couple other games that have a similar art style to this (even
 
 Gloomwood
 
-![Gloomwood](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f1b56ef0-5edc-4c4f-aa06-308a8355a74e | width=500)
+![](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f1b56ef0-5edc-4c4f-aa06-308a8355a74e | width=500)
 
 Silent Hill
 
