@@ -8,7 +8,7 @@ Gloomwood
 
 Silent Hill
 
-![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/b6713611-4355-4a09-8847-16dd4229d1b1)
+![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/b6713611-4355-4a09-8847-16dd4229d1b1|width=500)
 
 Lake Haven
 
