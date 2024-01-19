@@ -65,4 +65,4 @@ When interacting with the terminal to analyze media the player opens the termina
 
 ## Gameplay Features
 - Insanity mechanic that messes with the perceived reality of the game.
-- In depth investigation systems.
+- ARG like investigation systems.
