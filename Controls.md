@@ -1,6 +1,6 @@
 # Controls
 
-[Game Title] has different controls for each of the styles of gameplay it incorporates. These boil down in to 3 control schemes for standard gameplay, inventory / menu controls, and "media" controls. Control schemes are broadly customizable, allowing for re-mapping using game engine input systems. Below is a list of the default control schemes and what they do.
+Misère has different controls for each of the styles of gameplay it incorporates. These boil down in to 3 control schemes for standard gameplay, inventory / menu controls, and "media" controls. Control schemes are broadly customizable, allowing for re-mapping using game engine input systems. Below is a list of the default control schemes and what they do.
 
 ## Standard Controls
 
@@ -35,7 +35,7 @@ Interactions are a set of more complex actions that are context dependent. This 
 - E -> interact
 
 ### Combat:
-Combat in [Game Title] is dependent on what the player has equipped. This can range from a melee weapon like a fire axe, or a ranged weapon like the player's pistol. Standard attacks are made using the left mouse button. The right mouse button's function is dependent on what is equipped, and can be aim down sights, a heavy attack, or an alternate use for the equipment. In the case of an equipment that needs to be reloaded or recharged, the R key handles that functionality.
+Combat in Misère is dependent on what the player has equipped. This can range from a melee weapon like a fire axe, or a ranged weapon like the player's pistol. Standard attacks are made using the left mouse button. The right mouse button's function is dependent on what is equipped, and can be aim down sights, a heavy attack, or an alternate use for the equipment. In the case of an equipment that needs to be reloaded or recharged, the R key handles that functionality.
 - Left Mouse -> attack
 - Right Mouse -> ADS / Heavy / Alternate
 - R -> Reload
@@ -46,7 +46,7 @@ What the player has equipped is important to the gameplay, so a there are a few 
 - Scroll Wheel -> cycle through equipment
 
 ### Sneaking:
-In [Game Title] it can be advantageous for a player to sneak, so basic sneaking controls are in the game. This just involves changing to and from a sneaking state and both standard version of this feature are implemented to allow the player to pick which they would prefer using.
+In Misère it can be advantageous for a player to sneak, so basic sneaking controls are in the game. This just involves changing to and from a sneaking state and both standard version of this feature are implemented to allow the player to pick which they would prefer using.
 - C -> Toggle Sneak
 - Ctrl -> Sneak (while held down) *Overrides current sneaking mode
 
@@ -79,6 +79,6 @@ The inventory is like most other menus in the game, using WASD to move the selec
 
 ## Media Controls
 
-[Game Title] requires looking through media files to find clues. This is done through the terminal in the safe room, and has a set of controls to help edit media files to find the hidden messages and codes contained therein (often used as keys to continue progression).
+Misère requires looking through media files to find clues. This is done through the terminal in the safe room, and has a set of controls to help edit media files to find the hidden messages and codes contained therein (often used as keys to continue progression).
 
 Media files are accessed using entering a keyword to access the file, and then choosing which program the player wishes to open that media file in. Once opened, editing options are shown in the program to the player. These options generally include using the left and right arrow keys (or A & D keys) to control the direction and speed of playback, and the up and down arrow keys (or W & S keys) to modify attributes of the media file in the program.
