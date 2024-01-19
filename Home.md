@@ -1,1 +1,1 @@
-Welcome to the GDD-Horror-Game wiki!
+Welcome to the GDD-Horror-Game wiki! This is being used to create a game design document for a horror game called Misère. This is just a landing page and doesn't contain any information. To get started look to the index on the right of the page and choose which section you want to look at.
