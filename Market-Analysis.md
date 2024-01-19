@@ -10,4 +10,45 @@ There have also been many successful indie games in the survival horror genre, s
 
 ![Signalis_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/610a4fa6-f3b6-44ee-9828-140c69593fa6)![Outlast_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c57ce046-4fa6-42f5-84f3-3417d09f084a)![Amnesia-The-Dark-Descent-Cover-Art](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ec130b02-1dcd-4d04-87db-d87ccdea6d31)
 
+### Signalis
+Signalis's major strengths are its ambiguous story and puzzles. Signalis doesn't hold the player's hand and expects them to interpret the events of the story, and find the solutions to puzzles themselves. This gets the player thinking about both of these far after when they closed the game. This is something [Game Title] aims to recreate. 
+
+![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/cdb7d063-3813-4f5c-a5a4-3fe5f7e55bb9)
+
+take:
+- Trusting the player's intelligence
+- Metaphorical story elements
+- Oppressive atmosphere
+
+leave:
+- Resource management a little too strict 
+- Bosses don't feel fun
+
+### Outlast
+In many ways Outlast is fairly similar to [Game Title]. Both games involve a protagonist investigating something, both utilize darkness and shadows heavily in their resign, both are horror experiences in first person, etc... The main differences between the two aim to fix problems that Outlast had. Outlast lacks options in dealing with enemies (can only stealth around them), mostly lacks resource management, doesn't include gameplay variety, and lacks any time where the player is out of danger and able to reset their tension. All of these are things [Game Title] plans on addressing.
+
+![Outlast](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/409195db-9fe6-466d-90dd-d4c7f2dd3143)
+
+take:
+- dark and claustrophobic environment
+- Mostly humanoid enemies 
+
+leave:
+- no safe areas
+- no options for dealing with enemies
+- almost no resource management
+
+### Amnesia
+Amnesia, the most recent title Amnesia "the Bunker" specifically, is the closest game to [Game Title] on the list. It includes many important aspects to [Game Title]'s design and is an inspiration for the gameplay model. It utilizes that safe area, meaningful resource management, and player freedom in getting objectives done.
+
+![AmnesiaBunker](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c8b8e915-32c3-4d4c-9b4f-ce0a6574db6c)
+
+take:
+- safe areas
+- great resource management
+- interesting light system
+
+leave:
+- heavy reliance on a single monster
+
 
