@@ -1,8 +1,8 @@
-# What is [Game Title]?
+# What is Misère?
 
-[Game Title] is survival horror game meant to fit a perceived hole in medium for a more creeping and diegetic experience. The idea is to create a slower paced horror game that focuses on atmosphere and investigation. This should allow for the player to remain in a suspense state for longer. The game will require investigation and higher level reasoning skills, and so is targeting a more mature audience.
+Misère is survival horror game meant to fit a perceived hole in medium for a more creeping and diegetic experience. The idea is to create a slower paced horror game that focuses on atmosphere and investigation. This should allow for the player to remain in a suspense state for longer. The game will require investigation and higher level reasoning skills, and so is targeting a more mature audience.
 
-[Game Title] is a first person survival horror game with puzzle and investigation mechanics. It is aimed for Windows PC since this is the easiest platform to publish indie games for.
+Misère is a first person survival horror game with puzzle and investigation mechanics. It is aimed for Windows PC since this is the easiest platform to publish indie games for.
 
 ## Inspired by:
 Major inspirations for this project are:
@@ -23,7 +23,7 @@ The metaphorical story telling of Signalis is an inspiration for the project. Th
 ![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44ad2e66-32ff-439f-ad2b-4e2f728b7f62)
 
 - ### Her Story
-The non-linear story telling and file searching mechanics are a big inspiration for the story telling of [game title]. The use of searching through a variety of audio logs, videos, and other information is a something emulated in [game title]'s investigation mechanics.
+The non-linear story telling and file searching mechanics are a big inspiration for the story telling of Misère. The use of searching through a variety of audio logs, videos, and other information is a something emulated in Misère's investigation mechanics.
 
 ![HerStory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e2a23943-0a4a-4b6e-89be-77c735eba6fa)
 
@@ -37,7 +37,7 @@ This is a very similar idea to "House of Leaves", but done within a video game. 
 
  
 - ### Eternal Darkness
-The feel of this game is very different from what the [game title] is supposed to be. The main inspiration from this is the sanity mechanics. These would affect game elements and potentially even the player's game data or perceived exterior to the game.
+The feel of this game is very different from what the Misère is supposed to be. The main inspiration from this is the sanity mechanics. These would affect game elements and potentially even the player's game data or perceived exterior to the game.
 
 ![EternalDarkness](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/8268f6f7-89fc-4512-814d-0b439e23629b)
 
