@@ -23,7 +23,7 @@ The metaphorical story telling of Signalis is an inspiration for the project. Th
 ![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44ad2e66-32ff-439f-ad2b-4e2f728b7f62)
 
 - ### Her Story
-The non-linear story telling and file searching mechanics are a big inspiration for the story telling of Misère. The use of searching through a variety of audio logs, videos, and other information is a something emulated in Misère's investigation mechanics.
+The investigative story telling and file searching mechanics are a big inspiration for the story telling of Misère. The use of searching through a variety of audio logs, videos, and other information is a something emulated in Misère's investigation mechanics.
 
 ![HerStory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e2a23943-0a4a-4b6e-89be-77c735eba6fa)
 
