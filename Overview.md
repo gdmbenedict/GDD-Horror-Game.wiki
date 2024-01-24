@@ -13,38 +13,24 @@ Silent hill's atmosphere and slow pace are a big inspiration in the general feel
 ![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/46fb048e-b78c-41cb-8516-f23ab745879a)
 
 - ### Amnesia
-Amnesia's puzzle solving and first person perspective make it the closest inspiration for the game, but it relies too much on monsters that aren't very scary and this would be toned down for the game.
+Amnesia's puzzle solving and first person perspective make it the closest inspiration for the game.
 
 ![Amnesia](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/08b624ed-9fad-49e0-8e1e-e3abc3e3cae0)
 
-- ### Signalis
-The metaphorical story telling of Signalis is an inspiration for the project. This kind of diegetic story telling helps keep the player engaged in the story.
-
-![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44ad2e66-32ff-439f-ad2b-4e2f728b7f62)
-
 - ### Her Story
-The investigative story telling and file searching mechanics are a big inspiration for the story telling of Misère. The use of searching through a variety of audio logs, videos, and other information is a something emulated in Misère's investigation mechanics.
+The investigative story telling and file searching mechanics are a big inspiration for the story telling of Misère.
 
 ![HerStory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e2a23943-0a4a-4b6e-89be-77c735eba6fa)
 
-- ### House of Leaves
-The main inspiration from "House of Leaves" is having the world / levels distort and reality begin to break making the player feel lost and vulnerable. Since this is a book and not a video game no screenshots are provided.
-
 - ### P.T.
-This is a very similar idea to "House of Leaves", but done within a video game. Distorting space and making a home into a dangerous and terrifying place.
+Distorting space and making a home into a dangerous and terrifying place is something Misère aims to recreate
 
 ![PT](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/5d840332-8501-4553-b2ab-fa755a1d0da3)
 
- 
 - ### Eternal Darkness
-The feel of this game is very different from what the Misère is supposed to be. The main inspiration from this is the sanity mechanics. These would affect game elements and potentially even the player's game data or perceived exterior to the game.
+The main inspiration from this is the sanity mechanics.
 
 ![EternalDarkness](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/8268f6f7-89fc-4512-814d-0b439e23629b)
-
-- ### Alien: Isolation
-The save system of Alien: Isolation and the retro technology are an inspiration for the game. Though like Amnesia it relies heavily on being chased by monsters to provoke fear from the player.
-
-![Aliens](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/d0b5f6a0-4c6f-4340-ba07-cd1eb64c982d)
 
 - ### Prey(2017)
 The paranoia of Prey's gameplay is an inspiration, being achieved from enemy designs that keep the player feeling on the back foot.
