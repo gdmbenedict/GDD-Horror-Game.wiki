@@ -13,14 +13,11 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Health/Death](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Health-&-Death)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Interactions](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Interactions)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Save System](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Save-System)
-
 </details>
-
 <details>
 <summary><h1>User Interface</h1></summary>
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [UI Style Guide](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/UI-Style-Guide)
-
 </details>
