@@ -5,17 +5,17 @@
 # [Market Analysis](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Market-Analysis)
 # [Story & Setting](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Story-&-Setting)
 # [Art Style](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Art-style) 
-<h1>
-<details>
-<summary>Core Game Mechanics</summary>
 
+<details>
+<summary><h1>Core Game Mechanics</h1></summary>
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Player Actions & Abilities](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Player-Actions-&-Abilities)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Health/Death](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Health-&-Death)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Interactions](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Interactions)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Save System](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Save-System)
+
 </details>
-</h1>
+
 
 # [User Interface](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/User-Interface)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram)
