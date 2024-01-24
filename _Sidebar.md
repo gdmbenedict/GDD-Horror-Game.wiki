@@ -16,8 +16,11 @@
 
 </details>
 
+<details>
+<summary><h1>User Interface</h1></summary>
 
-# [User Interface](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/User-Interface)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [UI Style Guide](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/UI-Style-Guide)
+
+</details>
