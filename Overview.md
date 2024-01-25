@@ -7,35 +7,25 @@ Misère is a first person survival horror game with puzzle and investigation mec
 ## Inspired by:
 Major inspirations for this project are:
 
-- ### Silent Hill 
+![Inspirations Banner](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/33df4dbe-5c81-4aaa-863d-eb0fd534f003)
+
+Sources for box art in banner are: [Silent Hill 2](https://en.wikipedia.org/wiki/Silent_Hill_2), [Amnesia: The Bunker](https://en.wikipedia.org/wiki/Amnesia:_The_Bunker), [Her Story](https://www.imdb.com/title/tt5438010/), [P.T.](https://www.silenthillmemories.net/silent_hills/arts_en.htm), [Eternal Darkness](https://en.wikipedia.org/wiki/Eternal_Darkness)
+
+
+- ### Silent Hill 2
 Silent hill's atmosphere and slow pace are a big inspiration in the general feeling of the game.
 
-![SilentHill](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/46fb048e-b78c-41cb-8516-f23ab745879a)
-
-- ### Amnesia
-Amnesia's puzzle solving and first person perspective make it the closest inspiration for the game.
-
-![Amnesia](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/08b624ed-9fad-49e0-8e1e-e3abc3e3cae0)
+- ### Amnesia: The Bunker
+Amnesia's puzzle solving and first person perspective make it the closest inspiration for the game. The save system in this game is also a big inspiration for Misère.
 
 - ### Her Story
 The investigative story telling and file searching mechanics are a big inspiration for the story telling of Misère.
 
-![HerStory](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e2a23943-0a4a-4b6e-89be-77c735eba6fa)
-
 - ### P.T.
 Distorting space and making a home into a dangerous and terrifying place is something Misère aims to recreate
 
-![PT](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/5d840332-8501-4553-b2ab-fa755a1d0da3)
-
 - ### Eternal Darkness
 The main inspiration from this is the sanity mechanics.
-
-![EternalDarkness](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/8268f6f7-89fc-4512-814d-0b439e23629b)
-
-- ### Prey(2017)
-The paranoia of Prey's gameplay is an inspiration, being achieved from enemy designs that keep the player feeling on the back foot.
-
-![Prey2017](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/8e5281e9-ccff-4430-b571-4da83bd270cd)
 
 ## Summary:
 You are a P.I. in the 1980s. You've just been given a missing person case and went to the apartment complex where they used to live. The building and people were off, but by the time you realized you were in the belly of the beast, it was already too late.
