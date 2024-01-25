@@ -1,6 +1,5 @@
-The survival horror genre is a historically significant genre in the games industry, widely considered to have had its "golden age" back in the late 1990s and early 2000s. Throughout the rest of the 2000s it has had a lull, but there has been a recent resurgence in the genre in the late 2010s and 2020s.
+The survival horror genre is a historically significant genre in the games industry, widely considered to have had its "golden age" back in the late 1990s and early 2000s. Throughout the rest of the 2000s it has had a lull, but there has been a recent resurgence in the genre in the late 2010s and 2020s. This market analysis is targeting games of a similar scope to Misère, i.e. indie games.
 
-## Indie Games:
 There have been many successful indie games in the survival horror genre recently, showing that there is a market for these games outside of extremely high budget games. Examples of these game include game like "Signalis", and the "Outlast" franchise, as well as the franchise that kicked off the survival horror renaissance in the "Amnesia" franchise. These games are much closer to Misère in feeling, and each is expanded on for what this project plans to take and leave with them.
 
 ![Signalis_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/610a4fa6-f3b6-44ee-9828-140c69593fa6)![Outlast_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c57ce046-4fa6-42f5-84f3-3417d09f084a)![Amnesia-The-Dark-Descent-Cover-Art](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ec130b02-1dcd-4d04-87db-d87ccdea6d31)
