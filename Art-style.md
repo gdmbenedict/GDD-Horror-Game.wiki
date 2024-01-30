@@ -4,6 +4,8 @@ The requirements for the art style for Misère are that it is capable of giving 
 
 ![LakeHaven](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/0d0f9a19-40f5-4809-b5f5-ad523ce741be)
 
+source: [igdb.com](https://www.igdb.com/games/lake-haven-chrysalis)
+
 ### pros:
 - Dark and distinct lighting
 - Good combination of blocky polygons and details textures
@@ -14,6 +16,8 @@ The requirements for the art style for Misère are that it is capable of giving 
 ## Iron Lung
 
 ![IronLung](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44c032f3-cbdc-4df6-80aa-16a6754a2433)
+
+source: [Twitter.com](https://twitter.com/horrorvisuals/status/1505334753221873668)
 
 ### pros:
 - Good level of wear on the environment
@@ -26,6 +30,8 @@ The requirements for the art style for Misère are that it is capable of giving 
 ## Buckshot Roulette
 
 ![BuckshotRoulette](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e5fa3d87-791f-40f8-b6fa-e7ef75270a12)
+
+source: [tvtropes.org](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BuckshotRoulette)
 
 ### pros:
 - Great grainy textures achieved through filters
