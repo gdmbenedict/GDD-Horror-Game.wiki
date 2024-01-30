@@ -9,6 +9,8 @@ Signalis's major strengths are its ambiguous story and puzzles. Signalis doesn't
 
 ![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/cdb7d063-3813-4f5c-a5a4-3fe5f7e55bb9)
 
+source: [xboxachievments.com](https://www.xboxachievements.com/game/signalis/screenshots/2/)
+
 take:
 - Trusting the player's intelligence
 - Metaphorical story elements
@@ -23,6 +25,8 @@ In many ways Outlast is fairly similar to Misère. Both games involve a protagon
 
 ![Outlast](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/409195db-9fe6-466d-90dd-d4c7f2dd3143)
 
+source: [newgamenetwork.com](https://www.newgamenetwork.com/media/13146/outlast/)
+
 take:
 - dark and claustrophobic environment
 - Mostly humanoid enemies 
@@ -36,6 +40,8 @@ leave:
 Amnesia, the most recent title Amnesia "the Bunker" specifically, is the closest game to Misère on the list. It includes many important aspects to Misère's design and is an inspiration for the gameplay model. It utilizes that safe area, meaningful resource management, and player freedom in getting objectives done.
 
 ![AmnesiaBunker](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c8b8e915-32c3-4d4c-9b4f-ce0a6574db6c)
+
+source: [newgamenetwork.com](https://www.newgamenetwork.com/media/32089/amnesia-the-bunker/)
 
 take:
 - safe areas
