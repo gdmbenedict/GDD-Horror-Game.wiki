@@ -1,1 +1,13 @@
-Player Actions & Abilities
+# Movement Mechanics
+
+### Walking/Running
+
+### Jumping
+
+### Crouching
+
+# Combat Mechanics
+
+### Attack
+
+### Alternate
