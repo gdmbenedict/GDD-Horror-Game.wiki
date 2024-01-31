@@ -1,13 +1,47 @@
+# Resource Mechanics
+
+## Stamina
+Stamina is a resource managed by the player that allows them to perform strenuous actions like running, jumping, and using melee weapons.
+* Regenerates at a rate of %10 while not performing strenuous actions.
+* When low on stamina the player character starts panting which creates an audible sound that enemies might hear.
+* When the player runs out of stamina completely, stamina regeneration only starts 3 seconds later.
+* If player performs an action that would cost more than their remaining stamina, the action is allowed and stamina is set to 0 with clamping.
+* Stamina bar indicator is described in the [HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Player-Actions-%26-Abilities/_edit) portion of the UI section.
+
 # Movement Mechanics
 
-### Walking/Running
+## Walking/Running
+Walking is activated by using the movement keys (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). Running is activated using the Run button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). 
 
-### Jumping
+### Running
+* Player builds up speed until they reach 1.8 times player walking speed (over the course of 2 seconds).
+* Player loses stamina at a rate of 15% per second while running.
+* If player is crouched and activates running, this un-crouches the player.
+* Influence of momentum on jumping described in the jumping mechanic below.
+* Player cannot run while in the air.
 
-### Crouching
+## Jumping
+Jumping is performed by using the jump key (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)).
+
+* Jumping instantly uses 20% of the player's stamina.
+* Max jump height is 1/3 of the player character's height (roughly 24 inches).
+* Jumping is influenced by how long the player holds the jump button in a jump. Tapping the jump button gives 50% jump height, and holding it gives 100% jump height.
+* Air time while jumping is between 0.5 seconds for a short jump and 0.7 seconds for a tall jump
+* Jumping preserves the momentum of the player character. So the jump distance and direction is determined by the existing direction and speed of the player character going into the jump.
+* In the air the player retains a small amount of control. They are able to modify their existing momentum at a rate of 1/5 player walk speed.
+* If player is crouching when they jump, this un-crouches them. 
+
+
+## Crouching
+Crouching is performed by either using the crouch toggle (to toggle your crouch state) or by holding the crouch key to crouch (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)).
+
+* Crouching makes the player enter sneaking mode. This makes enemy detection of them 1/3 of regular enemy detection speed.
+* Crouching reduces the player character's height by 1/2 of their height.
+* When crouched the player moves at 1/2 of their walking speed.
+* If the player jumps or runs when crouched this un-crouches them.
 
 # Combat Mechanics
 
-### Attack
+## Attack
 
-### Alternate
+## Alternate
