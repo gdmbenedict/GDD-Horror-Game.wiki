@@ -1,5 +1,3 @@
-# Controls
-
 Misère has different controls for each of the styles of gameplay it incorporates. These boil down in to 3 control schemes for standard gameplay, inventory / menu controls, and "media" controls. Control schemes are broadly customizable, allowing for re-mapping using game engine input systems. Below is a list of the default control schemes and what they do.
 
 ## Standard Controls
