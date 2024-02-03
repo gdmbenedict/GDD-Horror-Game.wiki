@@ -1,5 +1,3 @@
-# Design Pillars
-
 Misère has a few concepts which are the foundation of the game experience. All these pillars come together to make the game as atmospheric as possible, and to encourage a feeling of tension in the player. These pillars are listed below in a rough order of more important to less important.
 
 ## Fear of the Unknown
