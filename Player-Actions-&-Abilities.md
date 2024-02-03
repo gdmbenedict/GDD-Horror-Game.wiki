@@ -43,5 +43,20 @@ Crouching is performed by either using the crouch toggle (to toggle your crouch 
 # Combat Mechanics
 
 ## Attack
+Attacking is performed by pressing the attack button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). What the weapon does when pressed, and how much damage it deals depends on the equipped weapon.
+
+* Attacking with a firearm shoots a shot from that firearm
+* Attacking with a melee weapon performs a light attack
+  * Light attacks with melee weapons cost stamina equivalent to ```(10 * weapon weight (lbs) / 2)%```
 
 ## Alternate
+Alternate function is performed performed by pressing the alternate button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). What the weapon's alternate function does when pressed depends on the equipped weapon.
+
+* For firearms the alternate function generally aims down the firearm's sight
+* For melee weapons the alternate function is generally a heavy weapon attack
+  * Heavy attacks with melee weapons cost stamina equivalent to ```(25 * weapon weight (lbs) / 2)%```
+  * Heavy weapon attacks do 2x the damage of a weapon's light attack
+* Some Weapons have non-standard alternate functions like the crowbar being able to open locked boxes
+
+## Reload
+Firearms require being loaded to perform their attacks. The reload function is performed by using the reload button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)).
