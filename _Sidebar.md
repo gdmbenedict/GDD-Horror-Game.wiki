@@ -13,6 +13,7 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Health/Death](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Health-&-Death)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Interactions](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Interactions)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Save System](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Save-System)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity)
 </details>
 <details>
 <summary><h1>User Interface</h1></summary>
