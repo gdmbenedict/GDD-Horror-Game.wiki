@@ -9,7 +9,6 @@ Misère saves only what it absolutely needs. This is partially done to give prog
 - Player inventory (what the player has on them)
 - Storage inventory (what items are being kept in the safe room's storage)
 - Info for endings (stats tracked to determine the player's ending)
-- Insanity value (the player's insanity level, detailed in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity) portion)
 - Special save conditions (if the save is unique in its context, described in the save mechanics section)
 - Timestamp
 
