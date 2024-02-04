@@ -24,7 +24,7 @@ The mechanics of saving in Misère are more limited than in many games.
 - 3 save slots per playthrough (first in first out queue) 
 
 ### Save and Load Contexts
-Saves and loads can also have special properties depending on the context of the game when initiated. This is a feature meant to add a perceived react-ability to the game. If there is a special context to the save when it is generated, it is tagged with a value. When this save is loaded, this will cause the player character to give a voice line acknowledging the this special circumstance. An example of this is when the player is killed for a special load context, and the early save for a special save context. In general load contexts get priority over save contexts.
+Saves and loads can also have special properties depending on the context of the game when initiated. This is a feature meant to add a perceived react-ability to the game. If there is a special context to the save when it is generated, it is tagged. When this save is loaded, this will cause the player character to give a voice line acknowledging the this special circumstance. An example of this is when the player is killed for a special load context, and the early save for a special save context. In general load contexts get priority over save contexts.
 
 ### Early Save
 The Early save is the only auto-save in the game. This save exists to bridge the gap between the tutorial and first save opportunity. the save is generated automatically at the end of the tutorial or if the player decides to skip the tutorial at any point. The save is only visible to the player from the load screen. The first time the player saves the game, this save is deleted. If this save is loaded it plays a special cutscene of the player being confused as to how they got to the safe room from their office. 
@@ -32,17 +32,15 @@ The Early save is the only auto-save in the game. This save exists to bridge the
 ## Save File Management
 
 ### Loading a Save:
-To load a save, the player must open the load save option in either the pause menu or the main menu. From this section they must decide which playthrough they wish to load. Once they decide which playthrough they want to load into, they then can select from one of the three save slots to load.
-
-When loading a save the game will start the player in a short cutscene (normally of the player waking up in the safe room). This cutscene can differ if the game is loaded from a special load context or a special save context.
+- Playthroughs are loaded through the playthrough selection (connection in [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram))
+- Saves are loaded through the save selection (connection in [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram))
+- Checks for corrupted save before loading
 
 ### Differentiating Saves:
 Saves are differentiated using the metrics of game completion (level the player is on) and time stamps of when the save was made. To help differentiate saves visually, there is also an image associated with the save based on the level that the player is on. 
 
 ### Deleting Saves:
-Both saves and playthroughs can be deleted. When a player is on either the saves or playthrough screens of the load process, they can select the delete option on the top right if the screen. Once the delete option is selected the player can navigate to the save or playthrough they want to delete and select it. This will prompt the player to confirm deletion. Once confirmed the save or playthrough is deleted and the deletion state is reset for the player.
-
-If all saves for a playthrough are deleted, this automatically deletes the playthrough and puts the player back in the normal selection state.
+Saves and Playthroughs can be deleted by selecting the delete button on the top left in both playthrough select and save select screens. Then the specific save or playthrough must be selected to delete it. If all saves for a playthrough are deleted, this automatically deletes the playthrough and puts the player back in the normal selection state.
 
 ### Corrupted Saves:
 To stop corrupted saves the game will do the following.
@@ -51,7 +49,9 @@ To stop corrupted saves the game will do the following.
 - Prioritize saving and loading over other operations like handling player input
 - Attempt to stop program from closing until the save or load operation is done if not stopped through task manager
 
-If a save is corrupted the game will attempt to read it. If the values cannot be correctly parsed / an error is thrown while attempting to read the file, the game will not attempt to load the file. In this case the game will give the player a corrupted save message and ask the player for permission to remove the file. If permission is given the game will delete the file as if the player had selected to delete it.
+If a save is corrupted the game will go through the following process:
+
+``` attempt save read -> give player corrupted save message -> ask to delete save -> delete corrupted save ```
 
 ### Edge Cases:
 Due to more limited save compatibilities, there are no edge cases besides the early save, covered in its own section in save mechanics above.
