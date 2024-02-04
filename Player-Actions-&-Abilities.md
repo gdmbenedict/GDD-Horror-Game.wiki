@@ -1,3 +1,5 @@
+_Note: Any mentions of stamina % are referencing % of maximum stamina._
+
 # Resource Mechanics
 
 ## Stamina
@@ -6,7 +8,7 @@ Stamina is a resource managed by the player that allows them to perform strenuou
 * When low on stamina the player character starts panting which creates an audible sound that enemies might hear.
 * When the player runs out of stamina completely, stamina regeneration only starts 3 seconds later.
 * If player performs an action that would cost more than their remaining stamina, the action is allowed and stamina is set to 0 with clamping.
-* Stamina bar indicator is described in the [HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Player-Actions-%26-Abilities/_edit) portion of the UI section.
+* Stamina bar indicator is described in the [HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD) portion of the UI section.
 
 # Movement Mechanics
 
