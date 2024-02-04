@@ -7,12 +7,6 @@ One of the guiding philosophies with the UI in Misère is to keep the player in 
 
 source: [medium.com](https://medium.com/super-jump/why-the-stealth-in-metro-2033-redux-is-so-immersive-9d113b8a269)
 
-For required prompts for interaction the Metro series also has a good example of minimalist UI
-
-![MetroButtonPrompt](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/7c0b87ff-e8c2-40b6-8228-0157b9630081)
-
-source: [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=463951675)
-
 ## Visual Theme
 Since the game is set in an investigative role during the 1980s, UI elements are modeled to look like the tools that an investigator from the time period would use. For example: the main menu is styled as an investigator's evidence board, graphical options are shown on a nearby 1980s box computer, and audio options are displayed on a tape recorder device. A good example of this is Alan Wake II (though this would contain menu options in Misère).
 
