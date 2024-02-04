@@ -22,12 +22,17 @@ Health Indicators in Misère try to keep to the minimalistic visual design of th
 Each of these gets worse the lower health the player is, and the pained grunts from the player character can allow enemies to detect them.
 
 ## Feedback on Health Changes:
-On taking damage, the player's screen will flash red for a frame then gradually return to normal over the course of 0.5 seconds. The player character also lets out a louder grunt of pain to signal that the player has taken damage.
+On taking damage the following occurs:
+- Visual UI element change to their new state
+- Red flash screen
+- Loud grunt of pain from the player character
 
-When healing, the player character lets out a sigh of relief as well having the game clear the visual indicators of damage from the player's screen.
+When healing:
+- Player character lets out a sigh of relief 
+- Game clear the visual indicators of damage from the player's screen.
 
 # Death
-When the player dies they gain some insanity (detailed in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity) section) and receive a quick death cutscene. The cutscene they watch is a first person perspective of being killed and the accompanying appropriate audio for the sound. These animations are made keeping in mind that monsters should be obscured to whatever extent is reasonably possible to help preserve the player's uncertainty and fear of them.
+When the player dies they gain some insanity (detailed in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity) section) and receive a quick death cutscene. The cutscene they watch is a first person perspective of being killed and the accompanying appropriate audio for the sound. These animations are made keeping in mind that monsters should be partially.
 
 After the player's death animation, or if the player dies in a way not directly associated with a death cutscene (ex: falling to their death or hitting a kill-plane), the screen fades to black and displays the message "you died". During this screen the player can also hear a solitary church bell chiming in the distance. From here the player can choose to quit the game or load one of their saves.
 
