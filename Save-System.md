@@ -18,9 +18,11 @@ Some values like player health and location are not tracked in saves because the
 Misère also has a separate file where it stores overall game progress. Here it saves what achievements the player has gotten as well as the endings that have been gotten in the game.
 
 ## Save Mechanics
-The mechanics of saving in Misère are more limited than in many games. There are no checkpoints or auto-save (except for the early save described in a section below), and only one save location. To save the game the player must interact with the terminal in the safe room and choose the save option. 
-
-When the game is saved, it saves in one of the 3 save slots available for that playthrough of the game. This save system works like a "first in, first out" queue, removing the oldest save and making a new save. These saves exist to be a backup if a save is corrupted.
+The mechanics of saving in Misère are more limited than in many games.
+- no checkpoints or auto-saves (except early save)
+- only one save location
+- save at the terminal
+- 3 save slots per playthrough (first in first out queue) 
 
 ### Save and Load Contexts
 Saves and loads can also have special properties depending on the context of the game when initiated. This is a feature meant to add a perceived react-ability to the game. If there is a special context to the save when it is generated, it is tagged with a value. When this save is loaded, this will cause the player character to give a voice line acknowledging the this special circumstance. An example of this is when the player is killed for a special load context, and the early save for a special save context. In general load contexts get priority over save contexts.
