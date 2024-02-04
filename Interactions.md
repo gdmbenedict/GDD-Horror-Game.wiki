@@ -12,7 +12,7 @@ In broad terms, the player can interact with:
 ## Indication
 For interactions that take place in the game world, a UI button prompt will appear over or by the object. Puzzles that are out in the world also use the interaction prompt to open their "puzzle menu".
 
-Interactions that take place outside of the game world, such as puzzles and inventory interactions, take place in their own "menus" with their own prompts (detailed in the [screen flow diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram) section)
+Interactions that take place outside of the game world, such as puzzles and inventory interactions, take place in their own "menus" with their own prompts (more details in the puzzle section below)
 
 ## Controls
 Everything that is interacted with in the game world (other than combat) can be interacted with using the interact button (detailed in the [controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls) section). Interactions in menus have their own controls, often the menu controls (also detailed in the [controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls) section), or custom controls for the interaction.
