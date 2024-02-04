@@ -22,3 +22,5 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [UI Style Guide](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/UI-Style-Guide)
 </details>
+
+# [Game Beat Chart](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Game-Beat-Chart)
