@@ -3,7 +3,6 @@
 # [Design Pillars](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Design-Pillars)
 # [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)
 # [Market Analysis](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Market-Analysis)
-# [Story & Setting](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Story-&-Setting)
 # [Art Style](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Art-style) 
 
 <details>
@@ -15,6 +14,21 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Save System](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Save-System)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity)
 </details>
+<details>
+<summary><h1>Narrative Design</h1></summary>
+
+### &nbsp;&nbsp;&nbsp;&nbsp; [Story & Setting Overview](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Story-&-Setting-Overview)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Story Summary](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Story-Summary)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Setting](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Setting)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Main Characters](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Main-Characters)
+</details>
+<summary><h1>Enemies</h1></summary>
+
+### &nbsp;&nbsp;&nbsp;&nbsp; [AI State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/AI-State-Machine)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Cultist)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Elite Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Elite%20Cultist)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: The Tainted](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-The-Tainted)
 <details>
 <summary><h1>User Interface</h1></summary>
 
