@@ -22,6 +22,7 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Setting](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Setting)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Main Characters](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Main-Characters)
 </details>
+<details>
 <summary><h1>Enemies</h1></summary>
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [AI State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/AI-State-Machine)
@@ -29,6 +30,7 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Cultist)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Elite Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Elite%20Cultist)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: The Tainted](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-The-Tainted)
+</details>
 <details>
 <summary><h1>User Interface</h1></summary>
 
