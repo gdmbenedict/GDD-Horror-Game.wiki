@@ -11,7 +11,7 @@ If the player is damaged they can restore their health one of two ways:
 
 The medical kit is located in the safe room and allows the player to top up their health before returning to the level outside. This method restores repeatable and has unlimited uses, but is only available in the safe room.
 
-Vials of tainted blood are available as an item found throughout the apartment complex. Using a vial fully health the player but increases their level of insanity (detailed in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki) section).
+Vials of tainted blood are available as an item found throughout the apartment complex. Using a vial fully heals the player but increases their level of insanity (detailed in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki) section).
 
 ## Health Indicators:
 Health Indicators in Misère try to keep to the minimalistic visual design of the HUD set out in the [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD) section. With that in mind health indicators are designed to be more diegetic, being conveyed in three different ways:
