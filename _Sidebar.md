@@ -29,7 +29,7 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Cultist)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Elite Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Elite%20Cultist)
-### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: The Tainted](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-The-Tainted)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: The Ascended](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-The-Tainted)
 </details>
 <details>
 <summary><h1>User Interface</h1></summary>
