@@ -2,4 +2,4 @@ Coming off of leave, Jude (an investigator) is tasked with a normal seeming miss
 
 Jude explores the apartment complex to look for clues as to the fate of Joan and to find a way out of their predicament. This is made harder as the apartment building shifts and breaks around him, and makes him take part in esoteric and strange puzzles to progress. All the while, the cult that inhabits the building is hunting Jude down, thirsty for blood. 
 
-When Jude finds out how to get out of the apartment they make a break for it, but the cult leader chases them down, coming together in a climactic battle where Jude needs to use their wits and weapons to defeat the cult leader, finally getting back their freedom.
+When Jude finds out how to get out of the apartment they make a break for it, but the cult leader chases them down, coming together in a climactic battle where Jude needs to use their wits and weapons to defeat the cult leader (Praeter), finally getting back their freedom.
