@@ -1,1 +1,1 @@
-page for the elite cultist enemy.
+page for the Devotees cultist enemy.
