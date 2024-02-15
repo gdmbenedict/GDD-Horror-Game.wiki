@@ -1,1 +1,0 @@
-page for the tainted enemy.
