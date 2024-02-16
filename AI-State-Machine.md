@@ -1,6 +1,8 @@
 This page describes the general enemy state machine used for most enemies. Mimics and "The Ascended" enemies follow a different AI pattern since they are more equivalent to a level hazard than a standard enemy.
 
-![GDDEnemyStateMachine (1)](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/187e3c25-0bb5-439f-af73-6b6c63463d34)
+![GDDEnemyStateMachine](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/9bd7489d-cdcd-4405-bf74-eb7746203d45)
+
+_Matthieu Benedict, 2024, GDD Enemy State Machine, made using [Draw.io](https://www.drawio.com)_
 
 ### Roaming/Patrolling:
 This is the idle state of the enemy. They either roam a designated area or patrol a designated route. An enemy can move from this state to [Alerted] is any of the following occurs.
