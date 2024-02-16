@@ -15,7 +15,7 @@ This is the idle state of the enemy. They either roam a designated area or patro
 - [Alerted] status for enemy gets triggered
 
 ### Alerted:
-While in [Roaming/Patrolling] if enemy enters [Alerted] state, it will perform the following:
+While in [Roaming/Patrolling] if enemy enters [Alerted] state (detailed in [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection) section, it will perform the following:
 
 1. **If player is visible:** Perform alert animation and sound effect combination from list of possible combinations.
    - Duration of combination depends on the specific combination and enemy type, but range from 1 second to 4 seconds to give the player a chance to run away.
@@ -30,7 +30,7 @@ While in [Roaming/Patrolling] if enemy enters [Alerted] state, it will perform t
 - Player position is broadcast to the enemy from a farther enemy (30 meters).
 
 #### What ends it?
-- Enemy does not see player and does not receive an updated last known position from broadcast for 20 seconds (this de-activated Alerted mode).
+- Enemy does not see player and does not receive an updated last known position (more info in [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection) section).
 - Enemy transitions to [Chasing] state or [Searching] state.
 
 ### Chasing:
