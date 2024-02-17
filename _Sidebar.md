@@ -27,9 +27,20 @@
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy-State-Machine)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection)
-### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Cultist)
-### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Elite Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Elite%20Cultist)
-### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: The Ascended](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-The-Tainted)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist Initiate](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-Cultist-Initiate)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist Devotees](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-Cultist-Devotees)
+
+<details>
+<summary><h3>The Ascended</h3></summary>
+ 
+   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Camera Man](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Camera-Man)
+   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Maid](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Maid)
+   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Grounds Keeper](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Grounds-Keeper)
+   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Jock](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Jock)
+   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Priest](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Priest)
+
+</details>
+
 </details>
 <details>
 <summary><h1>User Interface</h1></summary>
