@@ -10,6 +10,10 @@
 
 **Overview:** Jude Smith is a police investigator who has fallen into involvement with a cultish conspiracy. Over the course of the story the player determines what kind of person Jude is, whether that is a hard boiled detective that delves into danger, a timid administrative officer that avoids conflict, or curious investigator that turns over every rock.
 
+<p>
+<img align="right" src="GDDAssets/JuseSmithConcept.jpg">
+</p>
+
 **Description:** Jude is of average size and build, though a little athletic from his work. His features always seem to come off as unremarkable except for his pale skin and brilliant blue eyes (change color with progressing [insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity)). He's often wearing his favorite brown two piece suit and hat.
 
 **Motivations and Goals:** The motivations and goals of Jude throughout the story are ultimately decided by the player, but broadly speaking, Jude's goals are:
