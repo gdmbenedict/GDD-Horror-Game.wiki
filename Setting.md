@@ -4,11 +4,37 @@ Misère takes place almost entirely in an apartment complex (except for the tuto
 The apartment complex is also home to Praeter's cult as well twisted and corrupted environments and monsters. The different sections that the player visits are listed below:
 
 * **The Foyer:** open area full of cultists and statues and paintings that seem to watch you.
+
+![Entrance](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/30bb4271-3fe2-46d7-b3e7-212cbd20a5eb)
+
+*Matthieu Benedict, 2024, TheFoyer, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 * **The Gym:** corrupted environment that is mostly metal, populated by stronger cultists.
+
+![TheGym](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/72bd48ad-7356-45fd-ae69-64253d24ca52)
+
+*Matthieu Benedict, 2024, TheGym, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 * **The Arboretum:** corrupted greenhouse where flesh melds into plants.
+
+![TheArboretum](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c0bbe71d-e78c-4d14-ae09-f1f0277d35ba)
+
+*Matthieu Benedict, 2024, TheArboretum, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 * **The Laundry Room:** corrupted and flooded room with monsters that ambush the players.
+
+![TheLaundry](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f0f8b4eb-ed5c-4ecf-b551-2a2e248949ad)
+
+*Matthieu Benedict, 2024, TheLaundry, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 * **The Halls:** Twisting halls that warp and change as the player progresses through the game.
+
+![TheHalls](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/cf89d2ad-19e2-4f3a-9b2d-baedfc63f00b)
+
+*Matthieu Benedict, 2024, TheHalls, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 * **The Pit:** A mass of flesh an rusted metal that used to the basement of the building. (Resting place of failed mutations)
+   * Unfortunately, I was unable to generate a picture for this area due to Dall-E's safe image policies.
 
 ## Residents
 The apartment complex is filled with strange people. They seem to be dissociated with reality, often staring off into the distance as well as acting in strange way (in a manner similar to the people in H.P. Lovecraft's novella "The Shadow over Innsmouth"). The true nature of these people are the cultists that reside in the building. The apartment complex is also home to monsters and cultists in the process of transition to being a monster. These cultists and monsters live in the more corrupted portions of the apartment complex.
