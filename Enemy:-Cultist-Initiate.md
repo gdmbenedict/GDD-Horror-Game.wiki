@@ -11,7 +11,12 @@ The cultist initiate is the basic enemy of Misère. Though they are the easiest 
 | Sprint / Chase       | 6m/s         | 7m/s       |
 
 ### Attack:
-Cultist Initiates always carry just a knife. an attack with a knife does one unit of damage to the player, meaning the cultist can kill the player in 3 hits.
+- Cultist Initiate equipped with knife, deals 1 health damage to the player.
+- Fast attack speed, attack animation 1 second with short 0.3 second cooldown.
+- Attack range is very short, only 0.3 meters.
+
+### Health:
+Like the player character, Cultist Initiates have 3 units of health.
 
 ### Senses:
 - Standard vision detection cone described in the [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection) section. 
