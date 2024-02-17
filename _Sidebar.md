@@ -25,7 +25,7 @@
 <details>
 <summary><h1>Enemies</h1></summary>
 
-### &nbsp;&nbsp;&nbsp;&nbsp; [AI State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/AI-State-Machine)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy-State-Machine)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Cultist)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Elite Cultist](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:%20Elite%20Cultist)
