@@ -71,7 +71,7 @@ For broadcast to trigger the following must be true:
 - Enemy is killed, transitioning the enemy to the [Death] state (explicitly noted for the interaction with broadcast detailed above).
 
 ### Attack:
-Enemy attempts to attack the player using the weapon they are carrying. The enemy then checks if their attack is on cooldown, if it is not, the enemy initiates and attack. When an attack is initiated there is a small windup before the attack is performed. This windup depends on the enemy's weapon, ranging from 0.3 seconds to 2 seconds. If the enemy is using a melee weapon, they always hit. If the enemy is using a range weapon they have a 60% chance to hit the player with a projectile.
+Enemy attempts to attack the player using the weapon they are carrying. The enemy then checks if their attack is on cooldown, if it is not, the enemy initiates and attack. When an attack is initiated there is a small windup before the attack is performed. This windup depends on the enemy's weapon, ranging from 0.3 seconds to 2 seconds. If the enemy is using a melee weapon, they always hit. If the enemy is using a range weapon they always miss the first shot, then have a 60% chance to hit the player with a projectile every shot after.
 
 #### What Triggers it?
 For Attack to trigger the following must be true:
