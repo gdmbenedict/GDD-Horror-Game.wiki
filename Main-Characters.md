@@ -10,11 +10,11 @@
 
 **Overview:** Jude Smith is a police investigator who has fallen into involvement with a cultish conspiracy. Over the course of the story the player determines what kind of person Jude is, whether that is a hard boiled detective that delves into danger, a timid administrative officer that avoids conflict, or curious investigator that turns over every rock.
 
-<p>
-<img align="right" src="GDDAssets/JuseSmithConcept.jpg">
-</p>
-
 **Description:** Jude is of average size and build, though a little athletic from his work. His features always seem to come off as unremarkable except for his pale skin and brilliant blue eyes (change color with progressing [insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity)). He's often wearing his favorite brown two piece suit and hat.
+
+![JudeSmithConcept](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/7dbcdb7f-e4e1-4599-a395-995028b8e71f)
+
+*Matthieu Benedict, 2024, JudeSmithConcept, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 **Motivations and Goals:** The motivations and goals of Jude throughout the story are ultimately decided by the player, but broadly speaking, Jude's goals are:
 - Investigate the cult 
@@ -30,6 +30,12 @@
 
 Character abilities and actions can be found in the [Player Actions & Abilities](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Player-Actions-&-Abilities) section.
 
+![JudeSmithFullBody](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/9476451c-c4b3-4d2f-9e91-114ff90995fc)
+![JudeSmithInquisitive](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/11adfab4-67c4-4c93-a1c3-960ee599dd65)
+![JudeSmithInsanity](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/11051781-02c7-48c0-84cc-4a9df64304e5)
+
+*Matthieu Benedict, 2024, JudeSmithFullBody / JudeSmithInquisitve / JudeSmithInsanity, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 ## Joan
 
 ### Character BIO
@@ -42,6 +48,10 @@ Character abilities and actions can be found in the [Player Actions & Abilities]
 
 **Description:**
 Joan Schreiber is a short individual with a slender athletic frame. They have brown eyes, freckles, and blond hair that they have let grow out. Joan would often wear baggy pastel clothes as well as glasses. He would often be found with a camera around his neck and a notebook in his jacket's chest pocket. They never leave home without the bracelet that their mother made for them from dubious healing crystals.
+
+![JoanPortrait](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/320d0293-82a7-4574-806f-3c14d47ad968)
+
+*Matthieu Benedict, 2024, JoanPortrait, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 When Joan got turned into one of the "Ascended" his form was corrupted giving them a lanky wiry frame with tangling wires weaving in and out of their body. Their head was replaced with a stage light and lenses and cameras of various types protrude from their body. A long line of cables connect the head of the creature to whichever ventilation duct it came out of. The creature is connected to the building's security system, inhabiting the cameras. 
 
@@ -58,6 +68,11 @@ When Joan got turned into one of the "Ascended" his form was corrupted giving th
 - Joan always wished to be taller.
 - Joan did gymnastics as a child and teenager.
 
+![JoanWithComputer](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/db7a5c11-af06-4444-b9cf-dbe078ea10dd)
+![JoanExtraPicture](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/72ccb56c-1d6d-43be-a55d-f601d3d6646d)
+
+*Matthieu Benedict, 2024, JoanWithComputer / JoanExtraPicture, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 ## Praeter
 
 ### Character BIO
@@ -71,6 +86,10 @@ When Joan got turned into one of the "Ascended" his form was corrupted giving th
 **Description:**
 Praeter is a physically imposing man, both large in build and stature. He has hard sharp features, slicked back black hair, and sullen eyes. His face seems stony and stoic, hardly showing emotion. He wears blue cultist robes with a gold trim, and if in company outside the cult he wears a black suit as if attending a funeral.
 
+![PraeterPortrait](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/aa51ad36-c0e6-4ac2-9058-4f6165aeaab3)
+
+*Matthieu Benedict, 2024, PraeterPortrait, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 **Motivations and Goals:**
 - His sole aim appears to be achieving the will of the entity.
 
@@ -79,3 +98,10 @@ Praeter is a physically imposing man, both large in build and stature. He has ha
 - Praeter is able to change his voice at will, making it take on any sound he desires.
 - While Praeter prefers to manipulate people, he is not averse to the use of violence to achieve his goals.
 - Praeter has so fanatically fallen in to the presence of the entity that it is hard to tell where it begins and he ends.
+
+![PraeterGivingSermon](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/36bdb9e9-4447-42c7-8404-ec38b93c6674)
+![PraeterRegularClothes](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/89d3fcc8-6f13-4043-a9c2-3bb57dd59bd0)
+![PraeterTransforming](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e079a559-fd3e-41e3-97c6-0eb5d2c6f91c)
+
+
+*Matthieu Benedict, 2024, PraeterGivingSermon / PraeterRegularClothes / PraeterTransforming, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
