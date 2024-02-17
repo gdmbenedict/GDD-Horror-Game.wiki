@@ -53,8 +53,6 @@ Joan Schreiber is a short individual with a slender athletic frame. They have br
 
 *Matthieu Benedict, 2024, JoanPortrait, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
-When Joan got turned into one of the "Ascended" his form was corrupted giving them a lanky wiry frame with tangling wires weaving in and out of their body. Their head was replaced with a stage light and lenses and cameras of various types protrude from their body. A long line of cables connect the head of the creature to whichever ventilation duct it came out of. The creature is connected to the building's security system, inhabiting the cameras. 
-
 **Motivations and Goals:**
 - Wants to record the cult to expose them
 - Wants to write a detailed master's thesis on cults and the propagation of information
@@ -64,7 +62,7 @@ When Joan got turned into one of the "Ascended" his form was corrupted giving th
 - Most pieces of media retrieved by the player are from Joan.
    - Joan started encrypting their files when he figured out the cult was on to him.
 - When Joan was sneaking around the building he would use the ventilation system in the building.
-- Joan's fate was to be turned into the "Cameraman" ascended that roams "The Halls" during the later portion of the game.
+- Joan's fate was to be turned into the "Camera Man" ascended that roams "The Halls" during the later portion of the game. Information on the "Camera Man" can be found in its own enemy section [here](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended%3A-The-Camera-Man/_edit).
 - Joan always wished to be taller.
 - Joan did gymnastics as a child and teenager.
 
