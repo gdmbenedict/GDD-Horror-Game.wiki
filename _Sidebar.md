@@ -33,11 +33,11 @@
 <details>
 <summary><h3>The Ascended</h3></summary>
  
-   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Camera Man](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Camera-Man)
-   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Maid](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Maid)
-   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Grounds Keeper](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Grounds-Keeper)
-   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Jock](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Jock)
-   #### &nbsp;&nbsp;&nbsp;&nbsp; [The Priest](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Priest)
+   ### &nbsp;&nbsp;&nbsp;&nbsp; [The Camera Man](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Camera-Man)
+   ### &nbsp;&nbsp;&nbsp;&nbsp; [The Maid](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Maid)
+   ### &nbsp;&nbsp;&nbsp;&nbsp; [The Grounds Keeper](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Grounds-Keeper)
+   ### &nbsp;&nbsp;&nbsp;&nbsp; [The Jock](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Jock)
+   ### &nbsp;&nbsp;&nbsp;&nbsp; [The Priest](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Ascended:-The-Priest)
 
 </details>
 
