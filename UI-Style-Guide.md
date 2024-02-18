@@ -5,14 +5,14 @@ One of the guiding philosophies with the UI in Misère is to keep the player in 
 
 ![MetroUI](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/3bd28914-9289-47e0-a556-0b7f6d71edf6)
 
-source: [medium.com](https://medium.com/super-jump/why-the-stealth-in-metro-2033-redux-is-so-immersive-9d113b8a269)
+*Chandrayan Gupta, 2024, Why the Stealth in Metro 2033 Redux is So Immersive, [medium.com](https://medium.com/super-jump/why-the-stealth-in-metro-2033-redux-is-so-immersive-9d113b8a269)*
 
 ## Visual Theme
 Since the game is set in an investigative role during the 1980s, UI elements are modeled to look like the tools that an investigator from the time period would use. For example: the main menu is styled as an investigator's evidence board, graphical options are shown on a nearby 1980s box computer, and audio options are displayed on a tape recorder device. A good example of this is Alan Wake II (though this would contain menu options in Misère).
 
 ![AlanWake2_EvidenceBoard](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f16f0b64-5f44-4b17-bacb-1594f1cac8e8)
 
-source: [playstationtrophies.org](https://www.playstationtrophies.org/game/alan-wake-2/guide/how-to-complete-parade-float-overlap-ritual-watery)
+*Dan Webb, 2024, Alan Wake 2 - How to complete the parade float Overlap Ritual in Return 3: Local Girl, [playstationtrophies.org](https://www.playstationtrophies.org/game/alan-wake-2/guide/how-to-complete-parade-float-overlap-ritual-watery)*
 
 ## Color Palette and Contrast
 Like most of the game, the base color palette for UI in Misère is monochrome whites, greys and blacks as well as beiges, and browns. For menus that exist outside the context of the game world (ex: main menu, pause menu, load game, etc..) this is generally the monochrome colors to distance it from an in-game context. For diegetic menus and UI brown color palettes are preferred to convey a sense of being worn down and old.
