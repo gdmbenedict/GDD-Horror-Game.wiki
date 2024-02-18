@@ -33,11 +33,19 @@ The apartment complex is also home to Praeter's cult as well twisted and corrupt
 
 *Matthieu Benedict, 2024, TheHalls, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
-* **The Pit:** A mass of flesh an rusted metal that used to the basement of the building. (Resting place of failed mutations)
+* **The Pit:** A mass of flesh and rusted metal that used to the basement of the building. (Resting place of failed mutations)
+   * Structures here make no sense, twisting and not conforming to the laws of reality.
+   * The floor is strewn with the bodies of failed transformations into the Ascended creatures that roam the other areas.
    * Unfortunately, I was unable to generate a picture for this area due to Dall-E's safe image policies.
 
 ## Residents
 The apartment complex is filled with strange people. They seem to be dissociated with reality, often staring off into the distance as well as acting in strange way (in a manner similar to the people in H.P. Lovecraft's novella "The Shadow over Innsmouth"). The true nature of these people are the cultists that reside in the building. The apartment complex is also home to monsters and cultists in the process of transition to being a monster. These cultists and monsters live in the more corrupted portions of the apartment complex.
+
+Resident Odd Behaviors:
+- Looking "through" people
+- Muttering to themselves
+- Twitching constantly
+- Staying silent for long portions of time when talking
 
 ## The Cult
 The cult is broadly split into three castes, these being the initiates, the devotees, and the ascended. These titles refer to the different types of enemies in the game, but also to their place in the cult. Each is described a little below.
