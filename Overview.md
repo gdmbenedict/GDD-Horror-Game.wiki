@@ -9,8 +9,15 @@ Major inspirations for this project are:
 
 ![Inspirations Banner](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/33df4dbe-5c81-4aaa-863d-eb0fd534f003)
 
-Sources for box art in banner are: [Silent Hill 2](https://en.wikipedia.org/wiki/Silent_Hill_2), [Amnesia: The Bunker](https://en.wikipedia.org/wiki/Amnesia:_The_Bunker), [Her Story](https://www.imdb.com/title/tt5438010/), [P.T.](https://www.silenthillmemories.net/silent_hills/arts_en.htm), [Eternal Darkness](https://en.wikipedia.org/wiki/Eternal_Darkness)
+*Matthieu Benedict, 2024, Inspirations Banner*
+- *Team Silent, 2024, Silent Hill Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Silent_Hill_2)*
+- *Frictional Games, 2024, Amnesia: The Bunker Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Amnesia:_The_Bunker)*
+- *Same Barlow, 2024, Her Story Cover Art, [imdb.com](https://www.imdb.com/title/tt5438010/)*
+- *Kojima Productions, 2024, P.T. Logo, [silenthillmemories.net](https://www.silenthillmemories.net/silent_hills/arts_en.htm)*
+- *Silicon Knights, 2024, Eternal Darkness Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Eternal_Darkness)*
 
+
+The following describes how each game inspired Misère.
 
 - ### Silent Hill 2
 Silent hill's atmosphere and slow pace are a big inspiration in the general feeling of the game.
