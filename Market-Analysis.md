@@ -2,14 +2,19 @@ The survival horror genre is a historically significant genre in the games indus
 
 There have been many successful indie games in the survival horror genre recently, showing that there is a market for these games outside of extremely high budget games. Examples of these game include game like "Signalis", and the "Outlast" franchise, as well as the franchise that kicked off the survival horror renaissance in the "Amnesia" franchise. These games are much closer to Misère in feeling, and each is expanded on for what this project plans to take and leave with them.
 
-![Signalis_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/610a4fa6-f3b6-44ee-9828-140c69593fa6)![Outlast_cover](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c57ce046-4fa6-42f5-84f3-3417d09f084a)![Amnesia-The-Dark-Descent-Cover-Art](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ec130b02-1dcd-4d04-87db-d87ccdea6d31)
+![MarketAnalysisBanner](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ad388de3-7690-4a59-a56f-69776a64c53d)
+
+*Matthieu Benedict, 2024, MarketAnalysisBanner*
+- *Rose-Engine, 2024, Signalis Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Signalis)*
+- *Red Barrels, 2024, Outlast Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Outlast)*
+- *Frictional Games, 2024, Amnesia: The Bunker Cover Art, [Wikipedia.org](https://en.wikipedia.org/wiki/Amnesia:_The_Bunker)* 
 
 ## Signalis
 Signalis's major strengths are its ambiguous story and puzzles. Signalis doesn't hold the player's hand and expects them to interpret the events of the story, and find the solutions to puzzles themselves. This gets the player thinking about both of these far after when they closed the game. This is something Misère aims to recreate. 
 
 ![Signalis](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/cdb7d063-3813-4f5c-a5a4-3fe5f7e55bb9)
 
-source: [xboxachievments.com](https://www.xboxachievements.com/game/signalis/screenshots/2/)
+*Author Unkown, 2024, Signalis Screenshot Gallery, [xboxachievments.com](https://www.xboxachievements.com/game/signalis/screenshots/2/)*
 
 take:
 - Trusting the player's intelligence
@@ -25,7 +30,7 @@ In many ways Outlast is fairly similar to Misère. Both games involve a protagon
 
 ![Outlast](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/409195db-9fe6-466d-90dd-d4c7f2dd3143)
 
-source: [newgamenetwork.com](https://www.newgamenetwork.com/media/13146/outlast/)
+*Author Unknown, 2024, Outlast, [newgamenetwork.com](https://www.newgamenetwork.com/media/13146/outlast/)*
 
 take:
 - dark and claustrophobic environment
@@ -41,7 +46,7 @@ Amnesia, the most recent title Amnesia "the Bunker" specifically, is the closest
 
 ![AmnesiaBunker](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c8b8e915-32c3-4d4c-9b4f-ce0a6574db6c)
 
-source: [newgamenetwork.com](https://www.newgamenetwork.com/media/32089/amnesia-the-bunker/)
+*Author Unknown, 2024, Amnesia: The Bunker, [newgamenetwork.com](https://www.newgamenetwork.com/media/32089/amnesia-the-bunker/)*
 
 take:
 - safe areas
