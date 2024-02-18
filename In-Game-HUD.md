@@ -1,5 +1,9 @@
 # Core Principles and Functionality
-As outlined in the [UI Style Guide](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/UI-Style-Guide) in accordance with the [Design Pillars](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Design-Pillars) section, the guiding principle with Misère's UI is minimalism. This done both to keep the player tense from information that is not easily accessible, as well as keep the player immersed in the experience by reducing screen clutter. How this is achieved is detailed below. 
+As outlined in the [UI Style Guide](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/UI-Style-Guide) in accordance with the [Design Pillars](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Design-Pillars) section, the guiding principle with Misère's UI is minimalism. This done both to keep the player tense from information that is not easily accessible, as well as keep the player immersed in the experience by reducing screen clutter. A mockup of this interface is included below.
+
+![GDDHorrorUI](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/cff9a84d-f057-493b-be61-6c54035db794)
+
+*Background: Matthieu Benedict, 2024, HorrorSampleGameplay, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ## HUD Elements
 Hud elements are kept to a minimum as much as possible. Item resources are only available to be checked in the inventory menu, or through visual queues like seeing the bullets in a revolver's cylinder. Some elements are still important to convey through the HUD though. These elements are listed below:
