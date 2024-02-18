@@ -60,15 +60,15 @@ Puzzles are functionally mini-games played through menus. The particulars of eac
 
 ![SignalisPuzzle1](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/2a1815c0-4627-476b-b49e-35e85d42e4ca)
 
-source: [reddit.com](https://www.reddit.com/r/signalis/comments/11nnqbg/i_like_puzzles_in_signalis_but_this_puzzle_can_go/)
+*Redrum1917, 2024, I like puzzles in Signalis. But this puzzle can go f___ itself, [reddit.com](https://www.reddit.com/r/signalis/comments/11nnqbg/i_like_puzzles_in_signalis_but_this_puzzle_can_go/)*
 
 ![SignalisPuzzle2](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/fc1fb684-ce47-41cd-8cff-54466f2c4323)
 
-source: [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=2880789700)
+*JIN, 2024, SIGNALIS First Playthrough Walkthrough, [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=2880789700)*
 
 ![SignalisPuzzle3](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/430cacb0-8f71-4cad-90a1-c8e699f8b25a)
 
-source: [gameranx.com](https://gameranx.com/features/id/420808/article/signalis-x-ray-puzzle-solution-blank-key-card-puzzle/)
+*Peter Hunt Szpytek, 2024, Signalis: X-Ray Puzzle Solution | Blank Key Card Puzzle, [gameranx.com](https://gameranx.com/features/id/420808/article/signalis-x-ray-puzzle-solution-blank-key-card-puzzle/)*
 
 ## Terminal
 The terminal is a source of information for the player. The player can bring back files like videos and audio files on floppy disks and analyze them on the terminal. This is done by opening files, and going through them for information in a way not dissimilar to "Her Story" by Sam Barlow. The major differentiator is that there is an added ARG element. Some information is obscured in data and is only revealed once the player modifies some values. Examples of these would be pitch and playback speed for audio, or the brightness on a picture. 
