@@ -10,7 +10,11 @@ In broad terms, the player can interact with:
 - Terminal (file manipulation)
 
 ## Indication
-For interactions that take place in the game world, a UI button prompt will appear over or by the object. Puzzles that are out in the world also use the interaction prompt to open their "puzzle menu".
+For interactions that take place in the game world, a UI button prompt will appear over or by the object. Puzzles that are out in the world also use the interaction prompt to open their "puzzle menu". An example of an interaction prompt is found below. Additionally a mockup of an interaction prompt can be found in the [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD) section under User Interface.
+
+![MetroButtonPrompt](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/7c0b87ff-e8c2-40b6-8228-0157b9630081)
+
+*Exotek, 2014, 100% Achievement Guide | Walkthrough, [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=463951675)*
 
 Interactions that take place outside of the game world, such as puzzles and inventory interactions, take place in their own "menus" with their own prompts (more details in the puzzle section below)
 
