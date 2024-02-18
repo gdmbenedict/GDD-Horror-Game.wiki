@@ -1,6 +1,8 @@
 The following section describes the connections between screens in Misère. Below is a diagram showing the connections between screens as well as lists containing options available to the player on each screen.
 
-![GDD_ScreenFlowDiagram](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/954d075e-d58b-46e9-9b00-e80d04c9e4a6)
+![GDD_ScreenFlowDiagram](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/a4f59944-dd61-4516-8acc-ccb4f4d163a0)
+
+_Matthieu Benedict, 2024, GDD ScreenFlowDiagram, made using [Draw.io](https://www.drawio.com)_
 
 The diagram is coded using the following colors:
 - start -> blue
