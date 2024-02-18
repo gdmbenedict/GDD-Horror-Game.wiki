@@ -4,7 +4,7 @@ The requirements for the art style for Misère are that it is capable of giving 
 
 ![LakeHaven](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/0d0f9a19-40f5-4809-b5f5-ad523ce741be)
 
-source: [igdb.com](https://www.igdb.com/games/lake-haven-chrysalis)
+*Author Unknown, 2024, Lake Haven: Chrysalis, [igdb.com](https://www.igdb.com/games/lake-haven-chrysalis)*
 
 ### pros:
 - Dark and distinct lighting
@@ -17,7 +17,7 @@ source: [igdb.com](https://www.igdb.com/games/lake-haven-chrysalis)
 
 ![IronLung](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/44c032f3-cbdc-4df6-80aa-16a6754a2433)
 
-source: [Twitter.com](https://twitter.com/horrorvisuals/status/1505334753221873668)
+*horrorvisuals, 2024, twitter post, [twitter.com](https://twitter.com/horrorvisuals/status/1505334753221873668)*
 
 ### pros:
 - Good level of wear on the environment
@@ -31,7 +31,7 @@ source: [Twitter.com](https://twitter.com/horrorvisuals/status/15053347532218736
 
 ![BuckshotRoulette](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e5fa3d87-791f-40f8-b6fa-e7ef75270a12)
 
-source: [tvtropes.org](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BuckshotRoulette)
+*Author Unknown, 2024, Buckshot Roulette, [tvtropes.com](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/BuckshotRoulette)*
 
 ### pros:
 - Great grainy textures achieved through filters
