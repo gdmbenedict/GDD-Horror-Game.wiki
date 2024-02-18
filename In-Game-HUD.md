@@ -30,19 +30,19 @@ For required prompts for interaction the Metro series has a good example of mini
 
 ![MetroButtonPrompt](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/7c0b87ff-e8c2-40b6-8228-0157b9630081)
 
-source: [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=463951675)
+*Exotek, 2014, 100% Achievement Guide | Walkthrough, [steamcommunity.com](https://steamcommunity.com/sharedfiles/filedetails/?id=463951675)*
 
 EFT has a lot of dynamic HUD elements meant to keep the screen looking clean. This is an inspiration for the dynamic elements of the HUD in Misère.
 
 ![EFT_HUD](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/95775150-f0bc-4866-8cc2-a2ecffee9ca4)
 
-source: [escapefromtarkov.com](https://forum.escapefromtarkov.com/topic/115634-add-weight-health-hydration-energy-to-always-show-interface-elements/)
+*LilTweezy, 2024, Add Weight, Health, Hydration, & Energy to "Always show interface elements", [escapefromtarkov.com](https://forum.escapefromtarkov.com/topic/115634-add-weight-health-hydration-energy-to-always-show-interface-elements/)*
 
 EFT is also the main inspiration for how damage is displayed
 
 ![ESCAPE-FROM-TARKOV-DAMAGE-SCREEN](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/f15be7f1-aeaa-408e-b8f7-649fada8b726)
 
-source: [corrosionhour.com](https://www.corrosionhour.com/escape-from-tarkov-review/)
+*Gal, 2024, Escape From Tarkov Review, [corrosionhour.com](https://www.corrosionhour.com/escape-from-tarkov-review/)*
 
 ## Messages Area
 This area of the screen (located bottom left) is reserved for system messages to the play. Through normal gameplay this is used to deliver short messages (normally for why a player can not do something) to the player. These messages appear in the space for 3 seconds, and fade away over the next 2 seconds. If too many messages populate the box, the oldest messages are removed to make space for new messages. The behavior of the box can be influenced by the player's insanity score (more details in the [Insanity](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Insanity) section).
