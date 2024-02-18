@@ -22,6 +22,10 @@ Walking is activated by using the movement keys (described in [Controls](https:/
 * Influence of momentum on jumping described in the jumping mechanic below.
 * Player cannot run while in the air.
 
+![RunningGraphic](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/c769c9df-661f-48a3-8e74-65ab6a4180e7)
+
+*Matthieu Benedict, 2024, RunningGraphic, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 ## Jumping
 Jumping is performed by using the jump key (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)).
 
@@ -33,6 +37,9 @@ Jumping is performed by using the jump key (described in [Controls](https://gith
 * In the air the player retains a small amount of control. They are able to modify their existing momentum at a rate of 1/5 player walk speed.
 * If player is crouching when they jump, this un-crouches them. 
 
+![JumpingGrpahic](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/02707eb4-cf33-4ce1-bc54-44ef076707ed)
+
+*Matthieu Benedict, 2024, JumpingGrpahic, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ## Crouching
 Crouching is performed by either using the crouch toggle (to toggle your crouch state) or by holding the crouch key to crouch (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)).
@@ -42,6 +49,10 @@ Crouching is performed by either using the crouch toggle (to toggle your crouch 
 * When crouched the player moves at 1/2 of their walking speed.
 * If the player jumps or runs when crouched this un-crouches them.
 
+![CrouchGraphic](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e0028b78-38bc-4548-b07c-194ac21ffb3f)
+
+*Matthieu Benedict, 2024, CrouchGraphic, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
 # Combat Mechanics
 
 ## Attack
@@ -50,6 +61,10 @@ Attacking is performed by pressing the attack button (described in [Controls](ht
 * Attacking with a firearm shoots a shot from that firearm
 * Attacking with a melee weapon performs a light attack
   * Light attacks with melee weapons cost stamina equivalent to ```(10 * weapon weight (lbs) / 2)%```
+
+![AttackGraphic](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/2cfdf830-5d38-46b7-b55a-abfdd489f3b7)
+
+*Matthieu Benedict, 2024, AttackGraphic, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ## Alternate
 Alternate function is performed performed by pressing the alternate button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). What the weapon's alternate function does when pressed depends on the equipped weapon.
