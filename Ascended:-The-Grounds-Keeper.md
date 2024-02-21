@@ -1,1 +1,1 @@
-page for the grounds keeper enemy
+The Grounds Keeper is the third "Ascended" that the player meets. It is an introduction to high pressure puzzle solving. The main mechanic with the Grounds Keeper is that when the player fails a puzzle, the Grounds Keeper activates and chases down the player.
