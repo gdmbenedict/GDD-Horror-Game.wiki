@@ -42,8 +42,17 @@
 </details>
 
 </details>
+
 <details>
-<summary><h1>User Interface</h1></summary>
+<summary><h1>Levels</h1></summary>
+### &nbsp;&nbsp;&nbsp;&nbsp; [Level Overview](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-Overview)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Tutorial Level: Police Station](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Tutorial-Level:-Police-Station)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Level 1: Apartment Initial level](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
+### &nbsp;&nbsp;&nbsp;&nbsp; [Level 2: The Foyer](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-2:-The-Foyer)
+</details>
+
+<details>
+<summary><h1>Level</h1></summary>
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD)
