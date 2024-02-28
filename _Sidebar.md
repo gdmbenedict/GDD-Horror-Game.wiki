@@ -45,6 +45,7 @@
 
 <details>
 <summary><h1>Levels</h1></summary>
+
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Level Overview](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-Overview)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Tutorial Level: Police Station](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Tutorial-Level:-Police-Station)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Level 1: Apartment Initial level](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
