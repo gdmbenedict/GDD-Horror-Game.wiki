@@ -6,6 +6,8 @@ This level is the tutorial level for the game. A map with numbers denoting point
 
 ***Start**
 
+![TutorialLevelPlan_POI1](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/6513a38d-c602-46e7-ae90-51393a987c12)
+
 This place is a police office communal office. The area is mostly made from wood, and each desk has an old box style computer at the center of it, and stacks of paper and other paraphernalia cluttered around the desk. The room is brightly lit with large florescent lights hanging from the ceiling, and their hum along with the chatter between officers are the background sound for the area, only interrupted by the occasional muffled shot from the shooting range beside it.
 
 This is where the player starts the game, sitting at their own desk. The game starts with one of your coworkers approaching you and telling you that the police chief want a word with you about putting you on a new case after your leave. They suggest taking a moment to brush yourself up on the basics before heading to see the chief.
@@ -17,6 +19,8 @@ From here the player can chose to go immediately to see the chief and skip the t
 *Matthieu Benedict, 2024, TutorialLevel_CommunalOffice, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ### 2. Shooting Range
+
+![TutorialLevelPlan_POI2](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/5f6c6b14-ea9c-4313-9f72-2a586ef91955)
 
 This room is an indoor shooting range. The walls are heavily padded with sound dampening materials and the doors are sealed to stop sound leakage. Shooting cubicles stand between the walking area and the the targets. Once the player steps in to the area from area 1 the door locks behind them acting as a one way door. 
 
@@ -30,6 +34,8 @@ From here the player progresses to the next room in the tutorial (point of inter
 
 ### 3. Investigation Room
 
+![TutorialLevelPlan_POI3](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/45251d5c-f26f-4213-a10c-0af5093b0d0f)
+
 This room is intended to be the tutorial on the investigation / ARG elements of Misère. The room is cluttered with various papers and instruments discarded all over the room. On the south wall there's a large conspiracy board and on the other there is a desk with a large box computer with the department's IT guy standing by it (similar to the one found in the safe room described in the [Save System](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Save-System) section of the GDD).
 
 The IT guy explains to the player how to use the computer to extract some basic information as well as how to use the conspiracy board to organize information. The player will need to search the room to find media files and load them on to the computer to analyze them, then organize them on the conspiracy board in the right order to continue the tutorial.
@@ -41,6 +47,8 @@ From here the player can progress to the next room in the tutorial (point of int
 *Matthieu Benedict, 2024, TutorialLevel_InvestigationRoom, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ### 4. Puzzle Room
+
+![TutorialLevelPlan_POI4](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e11f150b-ff14-4452-a41e-346ea60fe04a)
 
 This is the department's forensic lab. The room is brightly illuminated by florescent lights like the communal office and some papers and pieces of evidence are spread across the desks, though in a more organized way than in the investigation room. The department's forensics expert sits in the back of the room.
 
@@ -56,6 +64,8 @@ Once the puzzle is completed the player can finish the tutorial and move to the 
 
 ### 5. Police Chief's Office
 
+![TutorialLevelPlan_POI5](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/892dac07-eb2b-4883-867c-88f3fb66422c)
+
 This is the police chief's office, and an introduction to the conversation mechanic used during the start of the game. The police chief talks to the player about starting them on a missing persons case for Joan Schreiber (more information found in [Story Summary](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Story-Summary) section of the GDD). Once the chief finishes their conversation with Jude, they give Jude their gun and badge and send them off.
 
 From here the player can leave the police department through point of interest 6, or do the tutorial if they haven't already by going to point of interest 2.
@@ -65,6 +75,8 @@ From here the player can leave the police department through point of interest 6
 *Matthieu Benedict, 2024, TutorialLevel_ChiefsOffice, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ### 6. Stairwell Exit
+
+![TutorialLevelPlan_POI6](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/49099e96-1810-4636-a979-097124a760bb)
 
 ***Exit**
 
