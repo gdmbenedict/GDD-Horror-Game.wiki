@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary><h1>Level</h1></summary>
+<summary><h1>User Interface</h1></summary>
 
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Screen Flow Diagram](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Screen-Flow-Diagram)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [In Game HUD](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/In-Game-HUD)
