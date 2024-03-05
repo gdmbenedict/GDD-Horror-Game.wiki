@@ -18,7 +18,7 @@ From here the player can chose to go immediately to see the chief and skip the t
 
 *Matthieu Benedict, 2024, TutorialLevel_CommunalOffice, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
-### 2. Shooting Range
+### 2. Shooting Range (Optional)
 
 ![TutorialLevelPlan_POI2](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/5f6c6b14-ea9c-4313-9f72-2a586ef91955)
 
@@ -32,7 +32,7 @@ From here the player progresses to the next room in the tutorial (point of inter
 
 *Matthieu Benedict, 2024, TutorialLevel_ShootingRange, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
-### 3. Investigation Room
+### 3. Investigation Room (Optional)
 
 ![TutorialLevelPlan_POI3](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/45251d5c-f26f-4213-a10c-0af5093b0d0f)
 
@@ -46,7 +46,7 @@ From here the player can progress to the next room in the tutorial (point of int
 
 *Matthieu Benedict, 2024, TutorialLevel_InvestigationRoom, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
-### 4. Puzzle Room
+### 4. Puzzle Room (Optional)
 
 ![TutorialLevelPlan_POI4](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/e11f150b-ff14-4452-a41e-346ea60fe04a)
 
@@ -62,7 +62,7 @@ This room is intended to be an introductions to puzzles in the game. The puzzle 
 
 Once the puzzle is completed the player can finish the tutorial and move to the next room over to talk to the police chief (point of interest 5)
 
-### 5. Police Chief's Office
+### 5. Police Chief's Office 
 
 ![TutorialLevelPlan_POI5](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/892dac07-eb2b-4883-867c-88f3fb66422c)
 
