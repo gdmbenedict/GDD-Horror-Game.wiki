@@ -1,3 +1,5 @@
+[[<< Prev Level]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Tutorial-Level:-Police-Station) [[Next Level >>]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-2:-The-Foyer)
+
 This level is the first level of the game. It focuses less on the confrontational aspects of the game, and more on setting a creepy or "off" tone of the area before reality starts to warp. The level is mostly focused on investigation elements and setting the scene for future levels. When another point of interest is mentioned it will given the acronym POI#. 
 
 ![Level1Plan](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/548a56b4-8887-4d8f-9a35-ba87993f54ad)
@@ -96,3 +98,5 @@ The other apartments on the floor are not particularly notable. They are all som
 10. Ms. Chambers (woman in her late-20s), exclusively talks in whispers
 11. Mr. Wells (man early 70s), wide and fake looking smile
 12. Mr. & Mrs. Lewis (both mid-20s), talk cryptically 
+
+[[<< Prev Level]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Tutorial-Level:-Police-Station) [[Next Level >>]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-2:-The-Foyer)
