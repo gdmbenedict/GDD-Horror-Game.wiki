@@ -1,3 +1,5 @@
+[[<< Prev Level]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
+
 This is the second level of the game. It is called "The Foyer". They player starts at the blue dot at the bottom of the map, and when they spawn in, this prompts Jude to make a comment about how this isn't the place he came in from.
 
 ![Level2Plan](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/1963d67b-6853-4be2-adf7-9de0d5af2b0f)
@@ -125,3 +127,5 @@ The elevator is quite a small one, only having space for one person, and a door 
 ![Level2_ServiceElevator](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/0cf98ef0-1da4-4f95-bfb8-effbc3ead9a5)
 
 *Matthieu Benedict, 2024, Level2_ServiceElevator, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
+
+[[<< Prev Level]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
