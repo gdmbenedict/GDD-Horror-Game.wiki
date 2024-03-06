@@ -1,3 +1,5 @@
+[[Next Level >>]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
+
 This level is the tutorial level for the game. A map with numbers denoting points of interest is included below:
 
 ![TutorialLevelPlan](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/930629eb-c473-4ad6-b03f-dfb77e1ae30c)
@@ -83,3 +85,5 @@ From here the player can leave the police department through point of interest 6
 This a a concrete stairwell leading outside of the police department, and is the exit for the tutorial level. Before the player talks to the police chief, there is a wet floor sign up that prevents entry to the exit.
 
 When the player leaves using the stairs, the screen fades to black and plays the sound of a car engine while loading the next level (implying the player is getting there by car).
+
+[[Next Level >>]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
