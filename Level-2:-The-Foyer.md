@@ -1,6 +1,6 @@
 [[<< Prev Level]](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Level-1:-Apartment-Initial-level)
 
-This is the second level of the game. It is called "The Foyer". They player starts at the blue dot at the bottom of the map, and when they spawn in, this prompts Jude to make a comment about how this isn't the place he came in from.
+This is the second level of the game. It is called "The Foyer". The player starts at the blue dot at the bottom of the map, and when they spawn in, this prompts Jude to make a comment about how this isn't the place he came in from.
 
 ![Level2Plan](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/1963d67b-6853-4be2-adf7-9de0d5af2b0f)
 
