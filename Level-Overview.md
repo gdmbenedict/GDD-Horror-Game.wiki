@@ -12,6 +12,9 @@ While there is no focal point or explicit destination in the game, there is the 
 
 The following map shows the progression through the levels (tutorial - 2).
 
+![MapOverview](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/9ba747c7-36e9-43ff-ac69-b68830bc97c1)
+
+
 ## Levels:
 For information on each of the areas you can look at their respective pages
 - [Tutorial Level: Police Station](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Tutorial-Level:-Police-Station)
