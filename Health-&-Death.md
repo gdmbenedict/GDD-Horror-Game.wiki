@@ -2,7 +2,7 @@
 Player health in Misère is low to help players stay in a tense state. The player has 3 units of health they can lose before they die (dying on the forth instance of damage).
 
 ## Losing Health:
-A player loses health generally through either taking damage during combat or for getting caught in a trap. Both of these deal one unit of health damage to the player. Players can also encounter monsters towards the end of the game; However, if these monsters successfully attack the player, the player immediately dies.
+A player loses health generally through either taking damage during combat or for getting caught in a trap. These can do a variable amount of damage to the player, but are generally 2 or lower. Players can also encounter monsters towards the end of the game; However, if these monsters successfully attack the player, the player immediately dies.
 
 ## Gaining Health:
 If the player is damaged they can restore their health one of two ways: 
