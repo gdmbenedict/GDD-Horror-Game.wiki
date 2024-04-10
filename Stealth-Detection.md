@@ -28,3 +28,6 @@ If a loud sound is emitted by the player or an environmental factor it alerts ne
 
 ### Losing Alerted:
 An enemy loses the alerted state when their detection threshold returns to 0%. Detection threshold degrades at a rate of 5% per second if no event to raise the detection threshold occurred that frame.
+
+### Stealth Feedback:
+Player's insight in to current state of an AI's detection is very limited. This is to keep in line with the [design pillars](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Design-Pillars) outlined in their own section. To maintain the unknown, the player can only tell that they are being detected by contextual voice lines and animations. There is no GUI or non-diegetic indicators for detection. 
