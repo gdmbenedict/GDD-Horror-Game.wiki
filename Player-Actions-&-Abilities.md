@@ -16,7 +16,7 @@ Stamina is a resource managed by the player that allows them to perform strenuou
 Walking is activated by using the movement keys (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). Running is activated using the Run button (described in [Controls](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Controls)). 
 
 ### Running
-* Player builds up speed until they reach 1.8 times player walking speed (over the course of 2 seconds).
+* Player builds up speed until they reach 2.3 times player walking speed (over the course of 2 seconds).
 * Player loses stamina at a rate of 15% per second while running.
 * If player is crouched and activates running, this un-crouches the player.
 * Influence of momentum on jumping described in the jumping mechanic below.
