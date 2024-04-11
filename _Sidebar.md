@@ -25,6 +25,7 @@
 <details>
 <summary><h1>Enemies</h1></summary>
 
+### &nbsp;&nbsp;&nbsp;&nbsp; [Enemies Summary](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemies-Summary)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy State Machine](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy-State-Machine)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Stealth Detection](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Stealth-Detection)
 ### &nbsp;&nbsp;&nbsp;&nbsp; [Enemy: Cultist Initiate](https://github.com/gdmbenedict/GDD-Horror-Game/wiki/Enemy:-Cultist-Initiate)
