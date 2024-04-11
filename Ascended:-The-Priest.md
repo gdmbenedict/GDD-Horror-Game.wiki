@@ -46,7 +46,7 @@ The Priest attacks by altering the environment and with long range tentacle atta
 
 #### Terrain Collapse:
 - Medium area of effect attack.
-- Deals 3 damage to the player (instantly killing them).
+- Deals 4 damage to the player (instantly killing them).
 - Activation time on this attack takes 6 seconds. 
 - Cooldown time in this attack is 30 seconds.
 
