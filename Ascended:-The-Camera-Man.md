@@ -26,10 +26,10 @@ Once the player has been detected, a loud roar will play across the map and the 
 ## Attributes:
 
 ### Speed:
-| **Speed**            | **Camera Man** | **Player** |
-|----------------------|----------------|------------|
-| Walk / Roam / Patrol | 2m/s           | 3m/s       |
-| Sprint / Chase       | 8m/s           | 7m/s       |
+| **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|------------|-------------------------|--------------------------|
+| Player     | 3m/s                    | 7m/s                     |
+| Camera Man | 2m/s                    | 8m/s                     |
 
 ### Attack:
 If the Camera Man catches the player the player will immediately die and receive a death animation.
