@@ -1,6 +1,6 @@
 This page describes the general enemy state machine used for most enemies. Mimics and "The Ascended" enemies follow a different AI pattern since they are more equivalent to a level hazard than a standard enemy.
 
-![GDDEnemyStateMachine](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/9bd7489d-cdcd-4405-bf74-eb7746203d45)
+![GDDEnemyStateMachine (3)](https://github.com/gdmbenedict/GDD-Horror-Game/assets/97464794/ebc3e895-85d3-41eb-a9f7-6bd1cca07da0)
 
 _Matthieu Benedict, 2024, GDD Enemy State Machine, made using [Draw.io](https://www.drawio.com)_
 
