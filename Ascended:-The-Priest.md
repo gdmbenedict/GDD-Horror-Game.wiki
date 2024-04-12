@@ -19,7 +19,12 @@ In this phase the player must kill the resulting abomination from phase 1. The c
 
 ### Speed:
 
-The Priest does not move traditionally, and does not have movement speed.
+During phase 1 The Priest moves with the same speed as the player (shown in the table below); However, during phase 2 the Priest does not move traditionally, and does not have movement speed. Instead the priest teleports to set positions around the boss arena.
+
+| **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|------------|-------------------------|--------------------------|
+| Player     | 3m/s                    | 7m/s                     |
+| Priest     | 3m/s                    | 7m/s                     |
 
 ### Attacks:
 
