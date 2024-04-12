@@ -8,7 +8,7 @@ Like the Cultist Initiate (described in the [Cultist Initiate](https://github.co
 | **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
 |------------|-------------------------|--------------------------|
 | Player     | 3m/s                    | 7m/s                     |
-| Initiate   | 3m/s                    | 7m/s                     |
+| Devotee    | 3m/s                    | 7m/s                     |
 
 ### Attack:
 Cultist Devotees have 2 attacks, one ranged and one melee.
