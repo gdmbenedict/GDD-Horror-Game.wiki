@@ -15,10 +15,10 @@ The Jock stalks the player when they enter the gym area. The Jock always knows w
 ## Attributes
 
 ### Speed:
-| Speed                | The Jock | Player |
-|----------------------|----------|--------|
-| Walk / Roam / Patrol | _NA_     | 3m/s   |
-| Sprint / Chase       | 6m/s     | 7m/s   |
+| **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|------------|-------------------------|--------------------------|
+| Player     | 3m/s                    | 7m/s                     |
+| Jock       | _NA_                    | 6m/s                     |
 
 ### Attack:
 - The Jock tries to slam the player with their fist for 2 damage to player health.
