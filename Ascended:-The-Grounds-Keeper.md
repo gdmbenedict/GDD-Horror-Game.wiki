@@ -17,10 +17,10 @@ If the player does nothing while the Grounds Keeper is in this state they will d
 ## Attributes:
 
 ### Speed:
-| Speed                | Grounds Keeper | Player |
-|----------------------|----------------|--------|
-| Walk / Roam / Patrol | NA             | 3m/s   |
-| Sprint / Chase       | 10m/s          | 7m/s   |
+| **Entity**     | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|----------------|-------------------------|--------------------------|
+| Player         | 3m/s                    | 7m/s                     |
+| Grounds Keeper | _NA_                    | 10m/s                    |
 
 ### Attack:
 If the Grounds Keeper catches the player the player will immediately die and receive a death animation.
