@@ -5,10 +5,10 @@ The cultist initiate is the basic enemy of Misère. Though they are the easiest 
 *Matthieu Benedict, 2024, Cultist, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ### Speed:
-| **Speed**            | **Initiate** | **Player** |
-|----------------------|--------------|------------|
-| Walk / Roam / Patrol | 2m/s         | 3m/s       |
-| Sprint / Chase       | 6m/s         | 7m/s       |
+| **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|------------|-------------------------|--------------------------|
+| Player     | 3m/s                    | 7m/s                     |
+| Initiate   | 2m/s                    | 6m/s                     |
 
 ### Attack:
 - Cultist Initiate equipped with knife, deals 1 health damage to the player.
