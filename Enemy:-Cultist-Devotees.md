@@ -5,10 +5,10 @@ Like the Cultist Initiate (described in the [Cultist Initiate](https://github.co
 *Matthieu Benedict, 2024, Elite Cultist, Generated using Dall-E 3.0 through [Bing](https://www.bing.com/images/create)*
 
 ### Speed:
-| **Speed**            | **Devotee** | **Player** |
-|----------------------|-------------|------------|
-| Walk / Roam / Patrol | 3m/s        | 3m/s       |
-| Sprint / Chase       | 7m/s        | 7m/s       |
+| **Entity** | **Roam / Patrol Speed** | **Sprint / Chase Speed** |
+|------------|-------------------------|--------------------------|
+| Player     | 3m/s                    | 7m/s                     |
+| Initiate   | 3m/s                    | 7m/s                     |
 
 ### Attack:
 Cultist Devotees have 2 attacks, one ranged and one melee.
